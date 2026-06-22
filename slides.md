@@ -1,69 +1,135 @@
 ## Scope
-* What is the SUSE QE Tools team
-* Who we are, What's in our responsibility
-* What happened in the past
-* What could be done in the future
+* How openQA started
+* What happened in the past years
+* What's next?
 
 Note:
-This talk will give an overview of who is the SUSE QE Tools team, what
-happened in the past year and what could be done in the future.
+A high-velocity update on the major advancements made within the QE ecosystem over the past year(s).
+
 
 ---
 
-## Who we are
+## How openQA started
 
-"The easiest way to provide complete quality for your software"
+openQA is turning 16!
 
-https://progress.opensuse.org/projects/qa/wiki/Tools
-
-* Two teams, 10 SUSE employees (*dev* and *infra*)
-* Engaged in various communities
-* Inter-department team, different backgrounds
-
----
-
-## What's in our responsibility
-
-https://progress.opensuse.org/projects/qa/wiki/Tools#Team-responsibilities
-
-* *dev:* openQA - upstream os-autoinst+openQA and operating openQA on o3
-* *infra:* QE infrastructure - OSD, o3 OS and base, qem-dashboard, hardware, compliance, etc. - SUSE specific solutions
-
----
-
-## What happened in the past
+<p><img src="img/openqa_initial_announcement.png" style="max-height: 300px;"></p>
+<p><img src="img/openqa_initial_announcement_making_video.png" style="max-height: 300px;"></p>
 
 <small>
-
-* From [resolved tasks](https://progress.opensuse.org/issues?query_id=541)
-  roughly 900 tickets per year
-* Fair split among sub-teams: 50% *dev*, 50% *infra*
-* Migration to new SUSE datacenters
-* We could shift focus again to development
-* Full version control awareness within openQA [poo#58184](https://progress.opensuse.org/issues/58184)
-* Improved code coverage in os-autoinst [poo#130414](https://progress.opensuse.org/issues/130414)
-* [team collaboration ad video](https://www.youtube.com/shorts/Y5_LeNhGqk0)
+our backend is still called "isotovideo" for good reason :)
+</small>
 
 ---
 
-### Roadmap of the next period
+### from core functionality …
 
-<small>
+<p><img src="img/openqa_test_list_2014.png" style="max-height: 300px;"></p>
+<p><img src="img/openqa_test_result_view_2014.png" style="max-height: 300px;"></p>
 
-Improve the openQA experience benefitting biggest user groups while staying compliant as well as performant:
-* openQA for SUSE customers [poo#127031](https://progress.opensuse.org/issues/127031)
-* Support switch to gitea for openSUSE/SUSE based products, e.g. SLE16 [poo#180626](https://progress.opensuse.org/issues/180626)
-* [ux] State-of-art user experience for openQA [poo#154768](https://progress.opensuse.org/issues/154768)
+---
+
+### quickly changing …
+
+<p><img src="img/openqa_test_result_view_2015.png" style="max-height: 300px;"></p>
+
+<p><img src="img/openqa_test_results_text_output_2020.png" style="max-height: 300px;"></p>
+
+---
+
+### to … modern, responsive design
+
+<p><img src="img/Screenshot_20260622_211636_responsive_group_overview.png" style="width: 40%;"></p>
+
+<p><img src="img/Screenshot_20260622_211713_openqa_test_overview.png" style="width: 60%;"></p>
+
+---
+
+### more information and buttons to click …
+
+<p><img src="img/Screenshot_20260330_134213_oqa_in_oqa_chained.png" style="max-height: 300px;"></p>
+
+<p><img src="img/Screenshot_20260319_094157_openqa_visualize_restarted_all_tests.png" style="max-height: 300px;"></p>
+
+---
+
+### links, dependencies, status favicons …
+
+<p><img src="img/Screenshot_20260331_164357_oqa_visualize_restarted.png" style="max-height: 300px;"></p>
+
+<p><img src="img/Screenshot_20260222_113641_openQA_test_overview_favicons.png" style="max-height: 300px;"></p>
+
+---
+
+### better integration into external workflows …
+
+<p><img src="img/Screenshot_20260420_190844_investigate_all_green.png" style="max-height: 300px;"></p>
+
+<p><img src="img/Screenshot_20260403_210900_qem_bot_detailed_comment.png" style="max-height: 300px;"></p>
+
+---
+
+### So … what is openQA?
+
+<video data-autoplay src="img/video.webm"></video>
+
+---
+
+### better documentation …
+
+try it: http://open.qa
+
+---
+
+### prettier command output and markers …
+
+<p><img src="img/Screenshot_20260424_215442_oqa_pretty_marker_labeled2.png" style="max-height:500px;"></p>
 
 
+---
+
+### fancy features ;) …
+
+<img src="img/Screenshot_20260618_092808_openqa_category_download_buttons.png" style="max-height: 300px;">
+<span></span>
+<img src="img/Screenshot_20260622_212134_openqa_llm_investigation.png" style="max-height: 300px;">
+
+---
+
+### We trust our users more :)
+
+<p><img src="img/Screenshot_20260130_101340_openqa_delete_job_group.png" style="height: 160px;"></p>
+
+<p><img src="img/Screenshot_20260303_082830_openqa_delete_account.png" style="max-height: 300px;"></p>
+
+---
+
+### Further noteworthy achievements
+
+* More maintainable codebase
+* Easier contribution to os-autoinst, openQA and openQA tests themselves
+* Constant updates of the infrastructure
+* Scaling up and out
+
+---
+
+## What's next?
+
+<em>Provide a modern, efficient and secure QE toolset
+<br>
+ready for the future
+</em>
+* Support switch to gitea for openSUSE/SUSE based products
+* AI integration with openQA
+* Improve text-mode tests view and command output
 
 ---
 
 ### The end … Questions? Corrections? Additions?
 
-<p><img src="img/chameleon.svg" style="max-height:300px;"></p>
+<p><img src="img/chameleon.svg" style="max-height: 300px;"></p>
 
-https://v.gd/okurz_osc25
+https://v.gd/okurz_osc26
 
 <small>
 Presentation created using <br><a href="https://github.com/krig/opensuse-presentation-template">https://github.com/krig/opensuse-presentation-template</a>

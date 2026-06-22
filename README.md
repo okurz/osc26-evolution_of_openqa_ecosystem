@@ -1,4 +1,4 @@
-# openSUSE Conference 2025 - SUSE QE Tools - State as of 2025
+# openSUSE Conference 2026 - Evolution of the openQA Ecosystem
 
 This repository uses a presentation template for
 [reveal.js](https://github.com/hakimel/reveal.js) with a theme based
